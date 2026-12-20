@@ -7,9 +7,9 @@ function Mores({show}){
         <div className="more_details">
             <Dropdown show={show}>
                 <Dropdown.Menu>
-                    <Dropdown.Item href="Career">Careers</Dropdown.Item>
-                    <Dropdown.Item href="Award">Awards</Dropdown.Item>
-                    <Dropdown.Item href="Press">Press Release</Dropdown.Item>
+                    <Dropdown.Item as={Link} to="/career">Careers</Dropdown.Item>
+                    <Dropdown.Item as={Link} to="/award">Awards</Dropdown.Item>
+                    <Dropdown.Item as={Link} to="/press">Press Release</Dropdown.Item>
                 </Dropdown.Menu>
             </Dropdown>
         </div>
