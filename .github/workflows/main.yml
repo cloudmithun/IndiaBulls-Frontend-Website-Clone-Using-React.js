@@ -1,5 +1,5 @@
 
-name: Deploy IndiaBulls React Website
+name: Build React project
 
 on:
   push:
@@ -34,7 +34,7 @@ jobs:
         run: npm ci
 
       - name: Build React project
-        run: npm run build
+        run: npm run build:github
 
       - name: Setup GitHub Pages
         uses: actions/configure-pages@v5

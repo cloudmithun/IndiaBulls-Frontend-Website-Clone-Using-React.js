@@ -102,7 +102,7 @@ function Layout() {
 
 function App() {
   return (
-    <Router>
+     <Router basename={process.env.REACT_APP_ROUTER_BASENAME || "/"}>
       <Layout />
     </Router>
   );

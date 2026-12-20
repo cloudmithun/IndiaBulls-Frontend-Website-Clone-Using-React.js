@@ -14,10 +14,12 @@
     "web-vitals": "^6.2.3"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject"
+  "start": "react-scripts start",
+  "build": "react-scripts build",
+  "build:github": "cross-env PUBLIC_URL=/IndiaBulls-Frontend-Website-Clone-Using-React.js REACT_APP_ROUTER_BASENAME=/IndiaBulls-Frontend-Website-Clone-Using-React.js react-scripts build",
+  "build:cloudflare": "cross-env PUBLIC_URL=. REACT_APP_ROUTER_BASENAME=/ react-scripts build",
+  "test": "react-scripts test",
+  "eject": "react-scripts eject"
   },
   "browserslist": {
     "production": [
@@ -30,5 +32,8 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "devDependencies": {
+    "cross-env": "^10.1.0"
   }
 }
